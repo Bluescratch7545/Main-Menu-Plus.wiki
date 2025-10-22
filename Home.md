@@ -1,4 +1,3 @@
-Welcome to the Main-Menu-Plus wiki!
-<img src="logo.png" width="150" alt="the mod's logo" />
+### Welcome to the Main-Menu-Plus wiki!
 
-This Mod Just Redoes The Main Menu With Animations
+**This Mod Just Redoes The Main Menu With Animations**
